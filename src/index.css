@@ -1,0 +1,28 @@
+ @import "tailwindcss";
+ 
+
+.Nav{
+  @apply flex justify-between h-[100px] items-center 
+} 
+
+
+.list-item{
+  @apply hidden sm:hidden lg:inline-block w-40 p-4 text-center
+}
+
+.btn{
+  @apply hidden sm:hidden lg:block  border-1 p-5 w-50 rounded-xl bg-sky-400 text-white text-xl cursor-pointer
+}
+
+.amperger{
+  @apply sm:block lg:hidden border-1 p-5 w-50 rounded-xl bg-sky-400 text-white text-xl cursor-pointer text-3xl
+}
+
+
+.templete{
+  @apply flex justify-center items-center h-[100vh] bg-amber-100
+}
+
+.contentheading{
+  @apply text-2xl
+}
